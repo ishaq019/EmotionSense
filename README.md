@@ -5,7 +5,7 @@
 ![EmotiCare Logo](https://img.shields.io/badge/EmotiCare-AI%20Emotion%20Detection-purple?style=for-the-badge&logo=brain&logoColor=white)
 
 [![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Visit%20App-success?style=for-the-badge)](https://emotcare.onrender.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/Lokesh071/Emotcare)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/ishaq019/Emotcare)
 [![Python](https://img.shields.io/badge/Python-3.8+-blue?style=for-the-badge&logo=python)](https://python.org)
 [![Flask](https://img.shields.io/badge/Flask-Web%20Framework-green?style=for-the-badge&logo=flask)](https://flask.palletsprojects.com)
 
@@ -80,7 +80,7 @@
 
 ### 1. **Clone Repository**
 ```bash
-git clone https://github.com/Lokesh071/Emotcare.git
+git clone https://github.com/ishaq019/Emotcare.git
 cd Emotcare
 ```
 
@@ -194,10 +194,10 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 <div align="center">
 
-**Lokesh071**
+**ishaq019**
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lokesh071)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://github.com/Lokesh071)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ishaq019)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://github.com/ishaq019)
 
 </div>
 
@@ -217,6 +217,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **⭐ Star this repository if you found it helpful!**
 
-**Made with ❤️ by [Lokesh071](https://github.com/Lokesh071)**
+**Made with ❤️ by [ishaq019](https://github.com/ishaq019)**
 
 </div>
